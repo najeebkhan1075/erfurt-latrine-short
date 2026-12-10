@@ -1,0 +1,154 @@
+{
+ "full_duration": 65.075458,
+ "sentence_sum_raw": 73.211707,
+ "scale": 0.8888668310930108,
+ "sentences": [
+  {
+   "sentence": "In eleven eighty-four, a royal peace meeting in Erfurt ended when the floor gave way beneath the nobles.",
+   "start": 0.0,
+   "end": 4.545,
+   "duration": 4.545,
+   "words": 18
+  },
+  {
+   "sentence": "King Henry the Sixth, eighteen and not yet emperor, had come to settle a land dispute between Archbishop Conrad and Landgrave Louis.",
+   "start": 4.545,
+   "end": 10.301,
+   "duration": 5.756,
+   "words": 22
+  },
+  {
+   "sentence": "On the twenty-sixth of July, bishops, counts, and citizens crowded onto an upper floor near the cathedral.",
+   "start": 10.301,
+   "end": 15.083,
+   "duration": 4.782,
+   "words": 17
+  },
+  {
+   "sentence": "Below them were old, rotten wooden beams, and beneath the ground floor, a latrine cesspit.",
+   "start": 15.083,
+   "end": 19.523,
+   "duration": 4.44,
+   "words": 15
+  },
+  {
+   "sentence": "More people arrived, adding weight to timber that had quietly weakened for years.",
+   "start": 19.523,
+   "end": 23.646,
+   "duration": 4.123,
+   "words": 13
+  },
+  {
+   "sentence": "Then the upper floor collapsed, breaking through the floor below it too.",
+   "start": 23.646,
+   "end": 26.769,
+   "duration": 3.123,
+   "words": 12
+  },
+  {
+   "sentence": "Many fell into the pit beneath.",
+   "start": 26.769,
+   "end": 28.812,
+   "duration": 2.043,
+   "words": 6
+  },
+  {
+   "sentence": "About sixty people died.",
+   "start": 28.812,
+   "end": 30.354,
+   "duration": 1.542,
+   "words": 4
+  },
+  {
+   "sentence": "This was a tragedy, not a punchline.",
+   "start": 30.354,
+   "end": 32.476,
+   "duration": 2.122,
+   "words": 7
+  },
+  {
+   "sentence": "Luckily, Henry and Conrad were seated in a stone window alcove, and it held.",
+   "start": 32.476,
+   "end": 36.073,
+   "duration": 3.597,
+   "words": 14
+  },
+  {
+   "sentence": "Unluckily, that stone could only save the people already sitting on it.",
+   "start": 36.073,
+   "end": 39.222,
+   "duration": 3.149,
+   "words": 12
+  },
+  {
+   "sentence": "They clung there until rescuers reached them with ladders.",
+   "start": 39.222,
+   "end": 41.607,
+   "duration": 2.385,
+   "words": 9
+  },
+  {
+   "sentence": "Henry left soon afterwards, the dispute unresolved, and became emperor seven years later.",
+   "start": 41.607,
+   "end": 45.546,
+   "duration": 3.939,
+   "words": 13
+  },
+  {
+   "sentence": "Think of everyone standing on one old bookshelf.",
+   "start": 45.546,
+   "end": 48.326,
+   "duration": 2.78,
+   "words": 8
+  },
+  {
+   "sentence": "It does not care about titles.",
+   "start": 48.326,
+   "end": 50.053,
+   "duration": 1.727,
+   "words": 6
+  },
+  {
+   "sentence": "It only feels weight, and rot.",
+   "start": 50.053,
+   "end": 52.017,
+   "duration": 1.964,
+   "words": 6
+  },
+  {
+   "sentence": "That was the physics: too much load, too little sound timber, nowhere for the force to go.",
+   "start": 52.017,
+   "end": 55.93,
+   "duration": 3.913,
+   "words": 17
+  },
+  {
+   "sentence": "The meeting was meant to decide who owned the land.",
+   "start": 55.93,
+   "end": 58.262,
+   "duration": 2.333,
+   "words": 10
+  },
+  {
+   "sentence": "Instead, it is remembered for the floor nobody had checked.",
+   "start": 58.262,
+   "end": 61.016,
+   "duration": 2.754,
+   "words": 10
+  },
+  {
+   "sentence": "Power could command armies.",
+   "start": 61.016,
+   "end": 62.796,
+   "duration": 1.779,
+   "words": 4
+  },
+  {
+   "sentence": "It could not make rotten wood strong.",
+   "start": 62.796,
+   "end": 65.075,
+   "duration": 2.28,
+   "words": 7
+  }
+ ]
+}

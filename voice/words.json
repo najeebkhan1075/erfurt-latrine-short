@@ -1,0 +1,1152 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.11
+ },
+ {
+  "word": "eleven",
+  "start": 0.15,
+  "end": 0.408
+ },
+ {
+  "word": "eighty-four,",
+  "start": 0.448,
+  "end": 0.927
+ },
+ {
+  "word": "a",
+  "start": 0.967,
+  "end": 1.04
+ },
+ {
+  "word": "royal",
+  "start": 1.08,
+  "end": 1.301
+ },
+ {
+  "word": "peace",
+  "start": 1.341,
+  "end": 1.562
+ },
+ {
+  "word": "meeting",
+  "start": 1.602,
+  "end": 1.896
+ },
+ {
+  "word": "in",
+  "start": 1.936,
+  "end": 2.047
+ },
+ {
+  "word": "Erfurt",
+  "start": 2.087,
+  "end": 2.344
+ },
+ {
+  "word": "ended",
+  "start": 2.384,
+  "end": 2.605
+ },
+ {
+  "word": "when",
+  "start": 2.645,
+  "end": 2.829
+ },
+ {
+  "word": "the",
+  "start": 2.869,
+  "end": 3.017
+ },
+ {
+  "word": "floor",
+  "start": 3.057,
+  "end": 3.277
+ },
+ {
+  "word": "gave",
+  "start": 3.317,
+  "end": 3.501
+ },
+ {
+  "word": "way",
+  "start": 3.541,
+  "end": 3.689
+ },
+ {
+  "word": "beneath",
+  "start": 3.729,
+  "end": 4.023
+ },
+ {
+  "word": "the",
+  "start": 4.063,
+  "end": 4.21
+ },
+ {
+  "word": "nobles.",
+  "start": 4.25,
+  "end": 4.545
+ },
+ {
+  "word": "King",
+  "start": 4.545,
+  "end": 4.73
+ },
+ {
+  "word": "Henry",
+  "start": 4.77,
+  "end": 4.991
+ },
+ {
+  "word": "the",
+  "start": 5.031,
+  "end": 5.179
+ },
+ {
+  "word": "Sixth,",
+  "start": 5.219,
+  "end": 5.478
+ },
+ {
+  "word": "eighteen",
+  "start": 5.518,
+  "end": 5.851
+ },
+ {
+  "word": "and",
+  "start": 5.891,
+  "end": 6.039
+ },
+ {
+  "word": "not",
+  "start": 6.079,
+  "end": 6.226
+ },
+ {
+  "word": "yet",
+  "start": 6.266,
+  "end": 6.414
+ },
+ {
+  "word": "emperor,",
+  "start": 6.454,
+  "end": 6.787
+ },
+ {
+  "word": "had",
+  "start": 6.827,
+  "end": 6.975
+ },
+ {
+  "word": "come",
+  "start": 7.015,
+  "end": 7.2
+ },
+ {
+  "word": "to",
+  "start": 7.24,
+  "end": 7.351
+ },
+ {
+  "word": "settle",
+  "start": 7.391,
+  "end": 7.649
+ },
+ {
+  "word": "a",
+  "start": 7.689,
+  "end": 7.763
+ },
+ {
+  "word": "land",
+  "start": 7.803,
+  "end": 7.988
+ },
+ {
+  "word": "dispute",
+  "start": 8.028,
+  "end": 8.324
+ },
+ {
+  "word": "between",
+  "start": 8.364,
+  "end": 8.66
+ },
+ {
+  "word": "Archbishop",
+  "start": 8.7,
+  "end": 9.106
+ },
+ {
+  "word": "Conrad",
+  "start": 9.146,
+  "end": 9.405
+ },
+ {
+  "word": "and",
+  "start": 9.445,
+  "end": 9.593
+ },
+ {
+  "word": "Landgrave",
+  "start": 9.633,
+  "end": 10.002
+ },
+ {
+  "word": "Louis.",
+  "start": 10.042,
+  "end": 10.301
+ },
+ {
+  "word": "On",
+  "start": 10.301,
+  "end": 10.417
+ },
+ {
+  "word": "the",
+  "start": 10.457,
+  "end": 10.612
+ },
+ {
+  "word": "twenty-sixth",
+  "start": 10.652,
+  "end": 11.155
+ },
+ {
+  "word": "of",
+  "start": 11.195,
+  "end": 11.311
+ },
+ {
+  "word": "July,",
+  "start": 11.351,
+  "end": 11.584
+ },
+ {
+  "word": "bishops,",
+  "start": 11.624,
+  "end": 11.972
+ },
+ {
+  "word": "counts,",
+  "start": 12.012,
+  "end": 12.322
+ },
+ {
+  "word": "and",
+  "start": 12.362,
+  "end": 12.517
+ },
+ {
+  "word": "citizens",
+  "start": 12.557,
+  "end": 12.905
+ },
+ {
+  "word": "crowded",
+  "start": 12.945,
+  "end": 13.255
+ },
+ {
+  "word": "onto",
+  "start": 13.295,
+  "end": 13.488
+ },
+ {
+  "word": "an",
+  "start": 13.528,
+  "end": 13.644
+ },
+ {
+  "word": "upper",
+  "start": 13.684,
+  "end": 13.917
+ },
+ {
+  "word": "floor",
+  "start": 13.957,
+  "end": 14.189
+ },
+ {
+  "word": "near",
+  "start": 14.229,
+  "end": 14.422
+ },
+ {
+  "word": "the",
+  "start": 14.462,
+  "end": 14.617
+ },
+ {
+  "word": "cathedral.",
+  "start": 14.657,
+  "end": 15.083
+ },
+ {
+  "word": "Below",
+  "start": 15.083,
+  "end": 15.339
+ },
+ {
+  "word": "them",
+  "start": 15.379,
+  "end": 15.592
+ },
+ {
+  "word": "were",
+  "start": 15.632,
+  "end": 15.845
+ },
+ {
+  "word": "old,",
+  "start": 15.885,
+  "end": 16.098
+ },
+ {
+  "word": "rotten",
+  "start": 16.138,
+  "end": 16.437
+ },
+ {
+  "word": "wooden",
+  "start": 16.477,
+  "end": 16.775
+ },
+ {
+  "word": "beams,",
+  "start": 16.815,
+  "end": 17.114
+ },
+ {
+  "word": "and",
+  "start": 17.154,
+  "end": 17.324
+ },
+ {
+  "word": "beneath",
+  "start": 17.364,
+  "end": 17.705
+ },
+ {
+  "word": "the",
+  "start": 17.745,
+  "end": 17.916
+ },
+ {
+  "word": "ground",
+  "start": 17.956,
+  "end": 18.254
+ },
+ {
+  "word": "floor,",
+  "start": 18.294,
+  "end": 18.593
+ },
+ {
+  "word": "a",
+  "start": 18.633,
+  "end": 18.718
+ },
+ {
+  "word": "latrine",
+  "start": 18.758,
+  "end": 19.099
+ },
+ {
+  "word": "cesspit.",
+  "start": 19.139,
+  "end": 19.523
+ },
+ {
+  "word": "More",
+  "start": 19.523,
+  "end": 19.745
+ },
+ {
+  "word": "people",
+  "start": 19.785,
+  "end": 20.096
+ },
+ {
+  "word": "arrived,",
+  "start": 20.136,
+  "end": 20.536
+ },
+ {
+  "word": "adding",
+  "start": 20.576,
+  "end": 20.887
+ },
+ {
+  "word": "weight",
+  "start": 20.927,
+  "end": 21.238
+ },
+ {
+  "word": "to",
+  "start": 21.278,
+  "end": 21.411
+ },
+ {
+  "word": "timber",
+  "start": 21.451,
+  "end": 21.762
+ },
+ {
+  "word": "that",
+  "start": 21.802,
+  "end": 22.024
+ },
+ {
+  "word": "had",
+  "start": 22.064,
+  "end": 22.242
+ },
+ {
+  "word": "quietly",
+  "start": 22.282,
+  "end": 22.637
+ },
+ {
+  "word": "weakened",
+  "start": 22.677,
+  "end": 23.077
+ },
+ {
+  "word": "for",
+  "start": 23.117,
+  "end": 23.295
+ },
+ {
+  "word": "years.",
+  "start": 23.335,
+  "end": 23.646
+ },
+ {
+  "word": "Then",
+  "start": 23.646,
+  "end": 23.83
+ },
+ {
+  "word": "the",
+  "start": 23.87,
+  "end": 24.017
+ },
+ {
+  "word": "upper",
+  "start": 24.057,
+  "end": 24.277
+ },
+ {
+  "word": "floor",
+  "start": 24.317,
+  "end": 24.538
+ },
+ {
+  "word": "collapsed,",
+  "start": 24.578,
+  "end": 24.982
+ },
+ {
+  "word": "breaking",
+  "start": 25.022,
+  "end": 25.353
+ },
+ {
+  "word": "through",
+  "start": 25.393,
+  "end": 25.687
+ },
+ {
+  "word": "the",
+  "start": 25.727,
+  "end": 25.874
+ },
+ {
+  "word": "floor",
+  "start": 25.914,
+  "end": 26.134
+ },
+ {
+  "word": "below",
+  "start": 26.174,
+  "end": 26.395
+ },
+ {
+  "word": "it",
+  "start": 26.435,
+  "end": 26.545
+ },
+ {
+  "word": "too.",
+  "start": 26.585,
+  "end": 26.769
+ },
+ {
+  "word": "Many",
+  "start": 26.769,
+  "end": 27.057
+ },
+ {
+  "word": "fell",
+  "start": 27.097,
+  "end": 27.385
+ },
+ {
+  "word": "into",
+  "start": 27.425,
+  "end": 27.713
+ },
+ {
+  "word": "the",
+  "start": 27.753,
+  "end": 27.983
+ },
+ {
+  "word": "pit",
+  "start": 28.023,
+  "end": 28.253
+ },
+ {
+  "word": "beneath.",
+  "start": 28.293,
+  "end": 28.812
+ },
+ {
+  "word": "About",
+  "start": 28.812,
+  "end": 29.153
+ },
+ {
+  "word": "sixty",
+  "start": 29.193,
+  "end": 29.534
+ },
+ {
+  "word": "people",
+  "start": 29.574,
+  "end": 29.973
+ },
+ {
+  "word": "died.",
+  "start": 30.013,
+  "end": 30.354
+ },
+ {
+  "word": "This",
+  "start": 30.354,
+  "end": 30.608
+ },
+ {
+  "word": "was",
+  "start": 30.648,
+  "end": 30.852
+ },
+ {
+  "word": "a",
+  "start": 30.892,
+  "end": 30.993
+ },
+ {
+  "word": "tragedy,",
+  "start": 31.033,
+  "end": 31.491
+ },
+ {
+  "word": "not",
+  "start": 31.531,
+  "end": 31.735
+ },
+ {
+  "word": "a",
+  "start": 31.775,
+  "end": 31.876
+ },
+ {
+  "word": "punchline.",
+  "start": 31.916,
+  "end": 32.476
+ },
+ {
+  "word": "Luckily,",
+  "start": 32.476,
+  "end": 32.835
+ },
+ {
+  "word": "Henry",
+  "start": 32.875,
+  "end": 33.115
+ },
+ {
+  "word": "and",
+  "start": 33.155,
+  "end": 33.315
+ },
+ {
+  "word": "Conrad",
+  "start": 33.355,
+  "end": 33.635
+ },
+ {
+  "word": "were",
+  "start": 33.675,
+  "end": 33.875
+ },
+ {
+  "word": "seated",
+  "start": 33.915,
+  "end": 34.194
+ },
+ {
+  "word": "in",
+  "start": 34.234,
+  "end": 34.354
+ },
+ {
+  "word": "a",
+  "start": 34.394,
+  "end": 34.474
+ },
+ {
+  "word": "stone",
+  "start": 34.514,
+  "end": 34.754
+ },
+ {
+  "word": "window",
+  "start": 34.794,
+  "end": 35.073
+ },
+ {
+  "word": "alcove,",
+  "start": 35.113,
+  "end": 35.433
+ },
+ {
+  "word": "and",
+  "start": 35.473,
+  "end": 35.633
+ },
+ {
+  "word": "it",
+  "start": 35.673,
+  "end": 35.793
+ },
+ {
+  "word": "held.",
+  "start": 35.833,
+  "end": 36.073
+ },
+ {
+  "word": "Unluckily,",
+  "start": 36.073,
+  "end": 36.486
+ },
+ {
+  "word": "that",
+  "start": 36.526,
+  "end": 36.715
+ },
+ {
+  "word": "stone",
+  "start": 36.755,
+  "end": 36.98
+ },
+ {
+  "word": "could",
+  "start": 37.02,
+  "end": 37.246
+ },
+ {
+  "word": "only",
+  "start": 37.286,
+  "end": 37.474
+ },
+ {
+  "word": "save",
+  "start": 37.514,
+  "end": 37.702
+ },
+ {
+  "word": "the",
+  "start": 37.742,
+  "end": 37.893
+ },
+ {
+  "word": "people",
+  "start": 37.933,
+  "end": 38.196
+ },
+ {
+  "word": "already",
+  "start": 38.236,
+  "end": 38.537
+ },
+ {
+  "word": "sitting",
+  "start": 38.577,
+  "end": 38.878
+ },
+ {
+  "word": "on",
+  "start": 38.918,
+  "end": 39.031
+ },
+ {
+  "word": "it.",
+  "start": 39.071,
+  "end": 39.222
+ },
+ {
+  "word": "They",
+  "start": 39.222,
+  "end": 39.397
+ },
+ {
+  "word": "clung",
+  "start": 39.437,
+  "end": 39.647
+ },
+ {
+  "word": "there",
+  "start": 39.687,
+  "end": 39.897
+ },
+ {
+  "word": "until",
+  "start": 39.937,
+  "end": 40.147
+ },
+ {
+  "word": "rescuers",
+  "start": 40.187,
+  "end": 40.502
+ },
+ {
+  "word": "reached",
+  "start": 40.542,
+  "end": 40.822
+ },
+ {
+  "word": "them",
+  "start": 40.862,
+  "end": 41.037
+ },
+ {
+  "word": "with",
+  "start": 41.077,
+  "end": 41.252
+ },
+ {
+  "word": "ladders.",
+  "start": 41.292,
+  "end": 41.607
+ },
+ {
+  "word": "Henry",
+  "start": 41.607,
+  "end": 41.837
+ },
+ {
+  "word": "left",
+  "start": 41.877,
+  "end": 42.07
+ },
+ {
+  "word": "soon",
+  "start": 42.11,
+  "end": 42.302
+ },
+ {
+  "word": "afterwards,",
+  "start": 42.342,
+  "end": 42.803
+ },
+ {
+  "word": "the",
+  "start": 42.843,
+  "end": 42.997
+ },
+ {
+  "word": "dispute",
+  "start": 43.037,
+  "end": 43.344
+ },
+ {
+  "word": "unresolved,",
+  "start": 43.384,
+  "end": 43.845
+ },
+ {
+  "word": "and",
+  "start": 43.885,
+  "end": 44.039
+ },
+ {
+  "word": "became",
+  "start": 44.079,
+  "end": 44.348
+ },
+ {
+  "word": "emperor",
+  "start": 44.388,
+  "end": 44.696
+ },
+ {
+  "word": "seven",
+  "start": 44.736,
+  "end": 44.966
+ },
+ {
+  "word": "years",
+  "start": 45.006,
+  "end": 45.237
+ },
+ {
+  "word": "later.",
+  "start": 45.277,
+  "end": 45.546
+ },
+ {
+  "word": "Think",
+  "start": 45.546,
+  "end": 45.852
+ },
+ {
+  "word": "of",
+  "start": 45.892,
+  "end": 46.045
+ },
+ {
+  "word": "everyone",
+  "start": 46.085,
+  "end": 46.544
+ },
+ {
+  "word": "standing",
+  "start": 46.584,
+  "end": 47.044
+ },
+ {
+  "word": "on",
+  "start": 47.084,
+  "end": 47.237
+ },
+ {
+  "word": "one",
+  "start": 47.277,
+  "end": 47.481
+ },
+ {
+  "word": "old",
+  "start": 47.521,
+  "end": 47.725
+ },
+ {
+  "word": "bookshelf.",
+  "start": 47.765,
+  "end": 48.326
+ },
+ {
+  "word": "It",
+  "start": 48.326,
+  "end": 48.474
+ },
+ {
+  "word": "does",
+  "start": 48.514,
+  "end": 48.76
+ },
+ {
+  "word": "not",
+  "start": 48.8,
+  "end": 48.997
+ },
+ {
+  "word": "care",
+  "start": 49.037,
+  "end": 49.283
+ },
+ {
+  "word": "about",
+  "start": 49.323,
+  "end": 49.619
+ },
+ {
+  "word": "titles.",
+  "start": 49.659,
+  "end": 50.053
+ },
+ {
+  "word": "It",
+  "start": 50.053,
+  "end": 50.224
+ },
+ {
+  "word": "only",
+  "start": 50.264,
+  "end": 50.548
+ },
+ {
+  "word": "feels",
+  "start": 50.588,
+  "end": 50.93
+ },
+ {
+  "word": "weight,",
+  "start": 50.97,
+  "end": 51.425
+ },
+ {
+  "word": "and",
+  "start": 51.465,
+  "end": 51.692
+ },
+ {
+  "word": "rot.",
+  "start": 51.732,
+  "end": 52.017
+ },
+ {
+  "word": "That",
+  "start": 52.017,
+  "end": 52.197
+ },
+ {
+  "word": "was",
+  "start": 52.237,
+  "end": 52.381
+ },
+ {
+  "word": "the",
+  "start": 52.421,
+  "end": 52.564
+ },
+ {
+  "word": "physics:",
+  "start": 52.604,
+  "end": 52.928
+ },
+ {
+  "word": "too",
+  "start": 52.968,
+  "end": 53.112
+ },
+ {
+  "word": "much",
+  "start": 53.152,
+  "end": 53.332
+ },
+ {
+  "word": "load,",
+  "start": 53.372,
+  "end": 53.588
+ },
+ {
+  "word": "too",
+  "start": 53.628,
+  "end": 53.771
+ },
+ {
+  "word": "little",
+  "start": 53.811,
+  "end": 54.063
+ },
+ {
+  "word": "sound",
+  "start": 54.103,
+  "end": 54.319
+ },
+ {
+  "word": "timber,",
+  "start": 54.359,
+  "end": 54.647
+ },
+ {
+  "word": "nowhere",
+  "start": 54.687,
+  "end": 54.974
+ },
+ {
+  "word": "for",
+  "start": 55.014,
+  "end": 55.158
+ },
+ {
+  "word": "the",
+  "start": 55.198,
+  "end": 55.342
+ },
+ {
+  "word": "force",
+  "start": 55.382,
+  "end": 55.598
+ },
+ {
+  "word": "to",
+  "start": 55.638,
+  "end": 55.746
+ },
+ {
+  "word": "go.",
+  "start": 55.786,
+  "end": 55.93
+ },
+ {
+  "word": "The",
+  "start": 55.93,
+  "end": 56.081
+ },
+ {
+  "word": "meeting",
+  "start": 56.121,
+  "end": 56.425
+ },
+ {
+  "word": "was",
+  "start": 56.465,
+  "end": 56.617
+ },
+ {
+  "word": "meant",
+  "start": 56.657,
+  "end": 56.884
+ },
+ {
+  "word": "to",
+  "start": 56.924,
+  "end": 57.038
+ },
+ {
+  "word": "decide",
+  "start": 57.078,
+  "end": 57.344
+ },
+ {
+  "word": "who",
+  "start": 57.384,
+  "end": 57.535
+ },
+ {
+  "word": "owned",
+  "start": 57.575,
+  "end": 57.803
+ },
+ {
+  "word": "the",
+  "start": 57.843,
+  "end": 57.995
+ },
+ {
+  "word": "land.",
+  "start": 58.035,
+  "end": 58.262
+ },
+ {
+  "word": "Instead,",
+  "start": 58.262,
+  "end": 58.621
+ },
+ {
+  "word": "it",
+  "start": 58.661,
+  "end": 58.781
+ },
+ {
+  "word": "is",
+  "start": 58.821,
+  "end": 58.941
+ },
+ {
+  "word": "remembered",
+  "start": 58.981,
+  "end": 59.42
+ },
+ {
+  "word": "for",
+  "start": 59.46,
+  "end": 59.619
+ },
+ {
+  "word": "the",
+  "start": 59.659,
+  "end": 59.819
+ },
+ {
+  "word": "floor",
+  "start": 59.859,
+  "end": 60.098
+ },
+ {
+  "word": "nobody",
+  "start": 60.138,
+  "end": 60.417
+ },
+ {
+  "word": "had",
+  "start": 60.457,
+  "end": 60.617
+ },
+ {
+  "word": "checked.",
+  "start": 60.657,
+  "end": 61.016
+ },
+ {
+  "word": "Power",
+  "start": 61.016,
+  "end": 61.372
+ },
+ {
+  "word": "could",
+  "start": 61.412,
+  "end": 61.767
+ },
+ {
+  "word": "command",
+  "start": 61.807,
+  "end": 62.281
+ },
+ {
+  "word": "armies.",
+  "start": 62.321,
+  "end": 62.796
+ },
+ {
+  "word": "It",
+  "start": 62.796,
+  "end": 62.957
+ },
+ {
+  "word": "could",
+  "start": 62.997,
+  "end": 63.319
+ },
+ {
+  "word": "not",
+  "start": 63.359,
+  "end": 63.573
+ },
+ {
+  "word": "make",
+  "start": 63.613,
+  "end": 63.882
+ },
+ {
+  "word": "rotten",
+  "start": 63.922,
+  "end": 64.298
+ },
+ {
+  "word": "wood",
+  "start": 64.338,
+  "end": 64.606
+ },
+ {
+  "word": "strong.",
+  "start": 64.646,
+  "end": 65.075
+ }
+]

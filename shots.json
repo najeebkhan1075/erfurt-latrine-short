@@ -1,0 +1,81 @@
+{
+ "duration_s": 65.075,
+ "flash": [
+  136,
+  140
+ ],
+ "fps": 30,
+ "note": "1 hook hall nobles floor uneasy; 2 cathedral exterior Henry between Conrad and Louis (flash 136); 3 crowd onto upper floor; 4 cutaway rotten beams dark pit void; 5 more arrive weight creaks; 6 floor collapses dust, no bodies; 7 memorial candles bowed figures; 8 luckily stone alcove ledge; 9 unluckily broken floor beside ledge; 10 ladders rescue; 11 Henry leaves cathedral emperor; 12 bookshelf analogy sagging shelf; 13 physics load arrows rotten beam; 14 golden cathedral callback",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 136
+  },
+  {
+   "id": 2,
+   "a": 136,
+   "b": 309
+  },
+  {
+   "id": 3,
+   "a": 309,
+   "b": 452
+  },
+  {
+   "id": 4,
+   "a": 452,
+   "b": 586
+  },
+  {
+   "id": 5,
+   "a": 586,
+   "b": 709
+  },
+  {
+   "id": 6,
+   "a": 709,
+   "b": 803
+  },
+  {
+   "id": 7,
+   "a": 803,
+   "b": 974
+  },
+  {
+   "id": 8,
+   "a": 974,
+   "b": 1082
+  },
+  {
+   "id": 9,
+   "a": 1082,
+   "b": 1177
+  },
+  {
+   "id": 10,
+   "a": 1177,
+   "b": 1248
+  },
+  {
+   "id": 11,
+   "a": 1248,
+   "b": 1366
+  },
+  {
+   "id": 12,
+   "a": 1366,
+   "b": 1561
+  },
+  {
+   "id": 13,
+   "a": 1561,
+   "b": 1678
+  },
+  {
+   "id": 14,
+   "a": 1678,
+   "b": 1952
+  }
+ ]
+}
